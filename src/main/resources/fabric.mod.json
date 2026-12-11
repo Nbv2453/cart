@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autocart",
+  "version": "${version}",
+  "name": "Auto Cart",
+  "description": "Schiesse mit dem Bogen: Die Mod baut dort, wo der Pfeil landet, Schienen und setzt Loren darauf.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.autocart.AutoCartMod"],
+    "client": ["com.autocart.client.AutoCartClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
